@@ -1,12 +1,5 @@
 [
   {
-    "name": "Travelodge London Chessington Tolworth Dec 26-31",
-    "url": "https://www.travelodge.co.uk/hotels/282/London-Chessington-Tolworth-hotel?checkIn=26/12/2026&checkOut=31/12/2026&rooms[0][adults]=3&rooms[0][children]=0&searchLocation=South%20London",
-    "expected": 211,
-    "target": 200,
-    "drop_pct": 5
-  },
-  {
     "name": "Travelodge Stratford Alcester Feb 14-18",
     "url": "https://www.travelodge.co.uk/hotels/180/Stratford-Alcester-hotel?checkIn=14/02/2027&checkOut=18/02/2027&rooms[0][adults]=3&rooms[0][children]=0&occr=off",
     "expected": 140,
